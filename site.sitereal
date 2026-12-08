@@ -9,7 +9,7 @@
       },
       "target": "cloudflare-workers"
     },
-    "url": "https://83bd0ed1-numplate.senseikatanacom.workers.dev/",
+    "url": "https://numplate.senseikatana.com",
     "name": "Numplate Generator",
     "description": "Find and sum your Car's plate",
     "favicon": "/og.png",
