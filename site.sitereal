@@ -489,6 +489,132 @@
       ],
       "frontmatter": "import AppIsland from '../components/AppIsland.vue';\nimport Footer from '../components/Footer.astro';\nimport Header from '../components/Header.astro';\nimport Layout from '../layouts/Layout.astro';",
       "file": "own"
+    },
+    "terms": {
+      "route": "terms",
+      "title": "Términos y Condiciones",
+      "root": [
+        {
+          "id": "r-code-terms-1",
+          "tag": "astro-code",
+          "attrs": {
+            "builder-data-element": "code",
+            "data-open": "<Layout>",
+            "data-close": "</Layout>"
+          },
+          "children": [
+            {
+              "id": "r-main-terms-1",
+              "tag": "main",
+              "classes": ["w-full", "max-w-2xl", "mx-auto", "my-12"],
+              "children": [
+                {
+                  "id": "r-code-terms-2",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<h1 class='text-3xl font-bold text-white tracking-tight'>Términos y Condiciones</h1><p class='text-slate-400 text-sm mt-2'>Última actualización: 8 de diciembre de 2026</p><div class='prose prose-invert mt-8 space-y-6 text-slate-300 text-sm leading-relaxed'><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>1. Aceptación de los términos</h2><p>Al acceder y utilizar el sitio web NumPlate (en adelante, «el Sitio»), aceptas estos Términos y Condiciones. Si no estás de acuerdo con ellos, te pedimos que no utilices el Sitio.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>2. Descripción del servicio</h2><p>NumPlate es una herramienta gratuita de entretenimiento que calcula el «número» de una matrícula española (formato 4 números + 3 letras) mediante reducción numerológica. Los resultados obtenidos son orientativos y no constituyen asesoramiento de ningún tipo.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>3. Uso correcto del servicio</h2><p>Te comprometes a utilizar el Sitio únicamente con fines legales y de acuerdo con estas condiciones. Queda prohibido hacer un uso del Sitio que pueda dañar, sobrecargar o deteriorar la disponibilidad del mismo.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>4. Propiedad intelectual</h2><p>Todo el contenido del Sitio (textos, diseño, logotipo y código) es propiedad de Sergio Jurado o de sus respectivos titulares, y está protegido por la legislación sobre propiedad intelectual. Queda prohibida su reproducción sin autorización.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>5. Limitación de responsabilidad</h2><p>El Sitio se proporciona «tal cual». No garantizamos la exactitud de los resultados obtenidos ni la disponibilidad continua del servicio. En ningún caso seremos responsables de daños derivados del uso de la aplicación.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>6. Modificaciones</h2><p>Podemos actualizar estos Términos y Condiciones en cualquier momento. La versión vigente será siempre la publicada en esta página.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>7. Contacto</h2><p>Para cualquier consulta sobre estos términos, puedes escribir a sergiojurado.casado@gmail.com.</p></section></div>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ],
+      "frontmatter": "import Layout from '../layouts/Layout.astro';",
+      "file": "own"
+    },
+    "privacy-policy": {
+      "route": "privacy-policy",
+      "title": "Política de Privacidad",
+      "root": [
+        {
+          "id": "r-code-privacy-1",
+          "tag": "astro-code",
+          "attrs": {
+            "builder-data-element": "code",
+            "data-open": "<Layout>",
+            "data-close": "</Layout>"
+          },
+          "children": [
+            {
+              "id": "r-main-privacy-1",
+              "tag": "main",
+              "classes": ["w-full", "max-w-2xl", "mx-auto", "my-12"],
+              "children": [
+                {
+                  "id": "r-code-privacy-2",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<h1 class='text-3xl font-bold text-white tracking-tight'>Política de Privacidad</h1><p class='text-slate-400 text-sm mt-2'>Última actualización: 8 de diciembre de 2026</p><div class='prose prose-invert mt-8 space-y-6 text-slate-300 text-sm leading-relaxed'><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>1. Responsable del tratamiento</h2><p>Responsable: Sergio Jurado. Correo de contacto: sergiojurado.casado@gmail.com.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>2. Datos que tratamos</h2><p>NumPlate no requiere registro ni recopila datos personales. La matrícula que introduces se procesa en tu propio dispositivo: el reconocimiento óptico de caracteres (OCR) se ejecuta íntegramente en tu navegador y no se envía a ningún servidor.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>3. Finalidades del tratamiento</h2><p>Al no recopilar datos personales, no realizamos tratamiento alguno de los mismos. El único propósito del Sitio es ofrecer la calculadora de matrículas en tiempo real.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>4. Derechos de las personas usuarias</h2><p>En la medida en que no tratamos datos personales, no existe ningún dato que puedas solicitar, rectificar o eliminar. Si, no obstante, tienes cualquier duda, puedes ponerte en contacto con nosotros y la resolveremos a la mayor brevedad.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>5. Enlaces a terceros</h2><p>El Sitio puede contener enlaces a sitios externos. No nos hacemos responsables de las políticas de privacidad de dichos sitios, por lo que te recomendamos revisarlas antes de facilitar cualquier dato.</p></section></div>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ],
+      "frontmatter": "import Layout from '../layouts/Layout.astro';",
+      "file": "own"
+    },
+    "cookies-policy": {
+      "route": "cookies-policy",
+      "title": "Política de Cookies",
+      "root": [
+        {
+          "id": "r-code-cookies-1",
+          "tag": "astro-code",
+          "attrs": {
+            "builder-data-element": "code",
+            "data-open": "<Layout>",
+            "data-close": "</Layout>"
+          },
+          "children": [
+            {
+              "id": "r-main-cookies-1",
+              "tag": "main",
+              "classes": ["w-full", "max-w-2xl", "mx-auto", "my-12"],
+              "children": [
+                {
+                  "id": "r-code-cookies-2",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<h1 class='text-3xl font-bold text-white tracking-tight'>Política de Cookies</h1><p class='text-slate-400 text-sm mt-2'>Última actualización: 8 de diciembre de 2026</p><div class='prose prose-invert mt-8 space-y-6 text-slate-300 text-sm leading-relaxed'><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>1. ¿Qué son las cookies?</h2><p>Las cookies son pequeños archivos de texto que se almacenan en tu dispositivo cuando visitas un sitio web. Permiten recordar información entre visitas.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>2. Cookies que utiliza NumPlate</h2><p>NumPlate no utiliza cookies propias de seguimiento ni de publicidad. La aplicación funciona sin necesidad de instalar cookies en tu navegador: la matrícula se procesa localmente y no se guarda ningún dato.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>3. Cookies de terceros</h2><p>Podemos cargar recursos externos (por ejemplo, fuentes de Google Fonts u otras librerías) que podrían establecer sus propias cookies. El Sitio no controla estas cookies, por lo que te recomendamos revisar las políticas de los proveedores correspondientes.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>4. Cómo gestionar las cookies</h2><p>Puedes configurar tu navegador para bloquear o eliminar las cookies, así como para recibir un aviso antes de que se instalen. Ten en cuenta que algunas funciones del Sitio podrían verse afectadas por dicha configuración.</p></section><section class='space-y-2'><h2 class='text-lg font-semibold text-white'>5. Modificaciones</h2><p>Podemos actualizar esta Política de Cookies cuando sea necesario. Cualquier cambio será publicado en esta página.</p></section></div>"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ],
+      "frontmatter": "import Layout from '../layouts/Layout.astro';",
+      "file": "own"
     }
   },
   "emitted": {

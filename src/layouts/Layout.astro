@@ -10,6 +10,12 @@ const {
   title = 'NumPlate | Calculadora Matrículas',
   description = 'Calculadora numérica de matrículas: descubre el número de tu matrícula española (4 números + 3 letras).',
 } = Astro.props;
+
+// Token de verificación de Google Search Console (numplate.senseikatana.com).
+// Se define como GOOGLE_SITE_VERIFICATION en .env (local) y en el entorno de build (producción).
+const googleVerification =
+  (import.meta.env.GOOGLE_SITE_VERIFICATION as string | undefined) ??
+  (globalThis.process?.env?.GOOGLE_SITE_VERIFICATION as string | undefined);
 ---
 
 <!doctype html>
@@ -19,6 +25,11 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>{title}</title>
     <meta name="description" content={description} />
+    {
+      googleVerification && (
+        <meta name="google-site-verification" content={googleVerification} />
+      )
+    }
     <meta name="generator" content={Astro.generator} />
     <link rel="icon" type="image/svg+xml" href={`${import.meta.env.BASE_URL}favicon.svg`} />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
