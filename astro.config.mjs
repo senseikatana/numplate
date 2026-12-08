@@ -1,33 +1,24 @@
 // @ts-check
 import { defineConfig } from "astro/config";
 import tailwindcss from "@tailwindcss/vite";
-
-import cloudflare from "@astrojs/cloudflare";
 import vue from "@astrojs/vue";
+import sitemap from "@astrojs/sitemap";
 
-// STATIC_BUILD=true -> salida 100% estática (GitHub Pages), sin adapter Cloudflare.
-// process.env siempre devuelve strings, así que se parsea a booleano.
-const isStaticBuild = ["true", "1", "yes", "on"].includes(
-  (process.env.STATIC_BUILD ?? "").trim().toLowerCase(),
-);
+// URL canónica del sitio: necesaria para que canonical, sitemap y og:image
+// se generen con URLs absolutas. Sobrescríbela con SITE_URL si hace falta.
+const site = process.env.SITE_URL ?? "https://numplate.senseikatana.com";
 
-// Default base '/' -> el sitio vive en la raíz del subdominio (numplate.senseikatana.com)
-// y en localhost:4321/. GitHub Pages sobrescribe con ASTRO_BASE=/plate-numerology/.
+// El sitio es 100% estático: sin adapter (Cloudflare/Vercel), publica una
+// carpeta de páginas que Vercel sirve directamente como sitio estático.
 export default defineConfig({
+  site,
   base: process.env.ASTRO_BASE ?? "/",
-  output: isStaticBuild ? "static" : "server",
-  // El sitio no usa imágenes (astro:assets) ni sesiones. Sin esto, @astrojs/cloudflare
-  // genera automáticamente los bindings "IMAGES" (Cloudflare Images) y "SESSION" (KV),
-  // que requieren aprovisionamiento en la cuenta y rompen el deploy.
-  session: false,
+  output: "static",
   vite: {
     resolve: {
       tsconfigPaths: true,
     },
     plugins: [tailwindcss()],
   },
-  ...(isStaticBuild
-    ? {}
-    : { adapter: cloudflare({ imageService: "compile" }) }),
-  integrations: [vue()],
+  integrations: [vue(), sitemap()],
 });

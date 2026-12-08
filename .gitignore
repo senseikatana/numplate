@@ -10,3 +10,5 @@ dist/
 .wrangler/
 # sitereal engine state (one machine, one run)
 .sitereal/
+
+.vercel

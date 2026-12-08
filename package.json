@@ -2,20 +2,13 @@
   "name": "plate-numerology",
   "version": "0.2.1",
   "type": "module",
-  "packageManager": "nub@0.8.3",
-  "devEngines": {
-    "packageManager": {
-      "name": "nub",
-      "version": "^0.8.3",
-      "onFail": "ignore"
-    }
-  },
+  "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "build:pages": "STATIC_BUILD=true ASTRO_BASE=/plate-numerology/ astro build",
-    "preview": "wrangler dev --assets ./dist/client",
-    "deploy": "astro build && wrangler deploy --assets ./dist/client",
+    "preview": "astro preview",
+    "deploy": "astro build",
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
@@ -30,13 +23,12 @@
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
-    "typescript": "^7.0.2",
-    "wrangler": "^4.171.1"
+    "typescript": "^7.0.2"
   },
   "author": "senseikatana - Sergio Jurado",
   "description": "Proyecto plate-numerology",
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.10",
+    "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vue": "^7.1.6",
     "@tailwindcss/vite": "^4.3.5",
     "astro": "^7.4.14",
