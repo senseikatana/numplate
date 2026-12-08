@@ -5,19 +5,9 @@
     "hosting": {
       "actions": {
         "github": true,
-        "host": true
+        "host": false
       },
-      "how": "upload",
-      "target": "cloudflare-workers",
-      "link": {
-        "host": "cloudflare",
-        "account": {
-          "id": "4978d9ebcc46d3a09b10903f76210789",
-          "name": "sergiojurado.casado@gmail.com"
-        },
-        "accountId": "d84658746e925afe768db13e48a136a7",
-        "name": "numplate"
-      }
+      "target": "cloudflare-workers"
     },
     "url": "https://83bd0ed1-numplate.senseikatanacom.workers.dev/",
     "name": "Numplate Generator",
