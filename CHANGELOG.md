@@ -7,6 +7,38 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.3.0] - 2026-12-08
+
+Highlights: fix(site): usar URL canónica numplate.senseikatana.com, plus 4 more changes.
+
+- 🐛 fix(site): usar URL canónica numplate.senseikatana.com `67dc2f7`
+  - `site.sitereal`
+- 🔹 Update site (2026-12-08 14:50) `a8be9ad`
+  - `site.sitereal`
+- 📦 build(bun.lock): add build and rimraf to package.json `8b9a56e`
+  - `bun.lock`
+  - `package.json`
+  - `public/googlebaa255df4d5b2767.html`
+- 📝 docs: reescribir README como wiki (EN) y actualizar AGENTS.md `348a809`
+  - `.atl/skill-registry.md`
+  - `AGENTS.md`
+  - `README.md`
+  - `astro.config.mjs`
+  - `bun.lock`
+  - `package.json`
+- 🔹 Update site (2026-12-08 14:30) `980378f`
+  - `.gitignore`
+  - `astro.config.mjs`
+  - `bun.lock`
+  - `package-lock.json`
+  - `package.json`
+  - `public/og.png`
+  - `site.sitereal`
+  - `src/layouts/Layout.astro`
+  - `src/pages/404.astro`
+  - `src/pages/robots.txt.ts`
+- 🚀 feat(pages): add isStaticBuild `391f04b`
+
 ## [0.2.1] - 2026-12-08
 
 Highlights: feat(pages): add isStaticBuild, plus 1 more change.
