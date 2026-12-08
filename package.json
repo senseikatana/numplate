@@ -5,7 +5,7 @@
   "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build",
+    "build": "rimraf dist && astro build",
     "preview": "astro preview",
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
@@ -20,6 +20,7 @@
     "husky": "^9.1.7",
     "lint-staged": "^17.7.0",
     "prettier": "^3.10.2",
+    "rimraf": "^6.1.4",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
