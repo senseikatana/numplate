@@ -1,6 +1,6 @@
 {
   "name": "plate-numerology",
-  "version": "0.1.6",
+  "version": "0.2.0",
   "type": "module",
   "packageManager": "nub@0.8.3",
   "devEngines": {

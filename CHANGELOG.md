@@ -7,6 +7,31 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.2.0] - 2026-12-08
+
+Highlights: feat: add legal pages, fix site base and add GSC verification, plus 2 more changes.
+
+- 🚀 feat: add legal pages, fix site base and add GSC verification `88a9428`
+  - `.env.example`
+  - `astro.config.mjs`
+  - `public/googlebaa255df4d5b2767.html`
+  - `site.sitereal`
+  - `src/components/Footer.astro`
+  - `src/layouts/Layout.astro`
+  - `src/pages/cookies-policy.astro`
+  - `src/pages/privacy-policy.astro`
+  - `src/pages/terms.astro`
+- 📦 build: update dependencies and wrangler routes `dd3a811`
+  - `bun.lock`
+  - `package.json`
+  - `wrangler.jsonc`
+- 📦 build(.gitignore): add drizzle-orm and postgres to package.json `645097a`
+  - `.gitignore`
+  - `package.json`
+- 🔹 ]7;file://localhost/home/senseikatana/Projects/numplatebun add v1.4.5 (a7733435c) `16e8aea`
+- 🔹 Update site (2026-12-08 11:55) `db860fb`
+- 📦 build(astro.config.mjs): update dependencies or build settings in 2 files `1886ab4`
+
 ## [0.1.6] - 2026-12-08
 
 Maintenance release with 2 changes.
