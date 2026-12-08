@@ -19,12 +19,16 @@
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
-    "db:studio": "drizzle-kit studio"
+    "db:studio": "drizzle-kit studio",
+    "prepare": "husky"
   },
   "devDependencies": {
     "@nubjs/types": ">=0.4.13 <=0.8.3",
     "@types/node": "^26.6.11",
     "drizzle-kit": "^0.31.11",
+    "husky": "^9.1.7",
+    "lint-staged": "^17.7.0",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "wrangler": "^4.147.0"
@@ -38,5 +42,10 @@
     "astro": "^7.3.5",
     "tesseract.js": "^7.0.0",
     "vue": "^3.5.24"
+  },
+  "lint-staged": {
+    "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,yml,yaml,css,scss,html}": [
+      "prettier --write"
+    ]
   }
 }
