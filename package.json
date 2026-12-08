@@ -40,6 +40,8 @@
     "@astrojs/vue": "^7.0.3",
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.3.5",
+    "drizzle-orm": "^0.45.4",
+    "postgres": "^4.2.0",
     "tesseract.js": "^7.0.0",
     "vue": "^3.5.24"
   },
