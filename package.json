@@ -1,14 +1,12 @@
 {
-  "name": "plate-numerology",
-  "version": "0.2.1",
+  "name": "numplate",
+  "version": "0.1.0",
   "type": "module",
   "packageManager": "bun@1.4.5",
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
-    "build:pages": "STATIC_BUILD=true ASTRO_BASE=/plate-numerology/ astro build",
     "preview": "astro preview",
-    "deploy": "astro build",
     "typecheck": "tsc --noEmit",
     "db:generate": "drizzle-kit generate",
     "db:migrate": "drizzle-kit migrate",
@@ -25,8 +23,6 @@
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   },
-  "author": "senseikatana - Sergio Jurado",
-  "description": "Proyecto plate-numerology",
   "dependencies": {
     "@astrojs/sitemap": "^3.7.7",
     "@astrojs/vue": "^7.1.6",
@@ -41,5 +37,7 @@
     "*.{js,jsx,ts,tsx,mjs,cjs,json,jsonc,md,yml,yaml,css,scss,html}": [
       "prettier --write"
     ]
-  }
+  },
+  "author": "senseikatana - Sergio Jurado",
+  "description": "Calculadora numérica de matrículas españolas (4 números + 3 letras)"
 }

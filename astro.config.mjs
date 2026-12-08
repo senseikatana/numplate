@@ -8,8 +8,8 @@ import sitemap from "@astrojs/sitemap";
 // se generen con URLs absolutas. Sobrescríbela con SITE_URL si hace falta.
 const site = process.env.SITE_URL ?? "https://numplate.senseikatana.com";
 
-// El sitio es 100% estático: sin adapter (Cloudflare/Vercel), publica una
-// carpeta de páginas que Vercel sirve directamente como sitio estático.
+// El sitio es 100% estático: sin adapter, publica una carpeta de páginas que
+// Cloudflare Pages sirve directamente como sitio estático.
 export default defineConfig({
   site,
   base: process.env.ASTRO_BASE ?? "/",
