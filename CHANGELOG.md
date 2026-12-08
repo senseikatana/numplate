@@ -7,6 +7,28 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
+## [0.2.1] - 2026-12-08
+
+Highlights: feat(pages): add isStaticBuild, plus 1 more change.
+
+- 🚀 feat(pages): add isStaticBuild `391f04b`
+  - `.env.example`
+  - `.gitignore`
+  - `CLAUDE.md`
+  - `astro.config.mjs`
+  - `package.json`
+  - `site.sitereal`
+  - `src/pages/cookies-policy.astro`
+  - `src/pages/privacy-policy.astro`
+  - `src/pages/terms.astro`
+- 📦 build(deploy): switch to server output and custom domain routing `3b7dc76`
+  - `astro.config.mjs`
+  - `wrangler.jsonc`
+- 🚀 feat: add legal pages, fix site base and add GSC verification `88a9428`
+- 📦 build: update dependencies and wrangler routes `dd3a811`
+- 📦 build(.gitignore): add drizzle-orm and postgres to package.json `645097a`
+- 🔹 ]7;file://localhost/home/senseikatana/Projects/numplatebun add v1.4.5 (a7733435c) `16e8aea`
+
 ## [0.2.0] - 2026-12-08
 
 Highlights: feat: add legal pages, fix site base and add GSC verification, plus 2 more changes.
