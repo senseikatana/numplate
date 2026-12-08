@@ -12,6 +12,7 @@ const isStaticBuild = process.env.STATIC_BUILD === "1";
 // y en localhost:4321/. GitHub Pages sobrescribe con ASTRO_BASE=/plate-numerology/.
 export default defineConfig({
   base: process.env.ASTRO_BASE ?? "/",
+  output: isStaticBuild ? "static" : "server",
   vite: {
     resolve: {
       tsconfigPaths: true,

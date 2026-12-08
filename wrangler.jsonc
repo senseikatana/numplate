@@ -10,12 +10,8 @@
   },
   "routes": [
     {
-      "pattern": "numplate.senseikatana.com/*",
-      "zone_name": "senseikatana.com",
-    },
-    {
-      "pattern": "numplate.senseikatana.com/",
-      "zone_name": "senseikatana.com",
+      "pattern": "numplate.senseikatana.com",
+      "custom_domain": true,
     },
   ],
   "observability": {
