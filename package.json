@@ -16,11 +16,15 @@
     "build:pages": "STATIC_BUILD=1 ASTRO_BASE=/plate-numerology/ astro build",
     "preview": "wrangler dev --assets ./dist/client",
     "deploy": "astro build && wrangler deploy --assets ./dist/client",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "drizzle-kit migrate",
+    "db:studio": "drizzle-kit studio"
   },
   "devDependencies": {
     "@nubjs/types": ">=0.4.13 <=0.8.3",
-    "@types/node": "^26.6.4",
+    "@types/node": "^26.6.11",
+    "drizzle-kit": "^0.31.11",
     "tailwindcss": "^4.3.3",
     "typescript": "^7.0.2",
     "wrangler": "^4.147.0"

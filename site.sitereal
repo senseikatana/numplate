@@ -1,0 +1,498 @@
+{
+  "format": "sitereal",
+  "version": 2,
+  "site": {
+    "hosting": {
+      "actions": {
+        "github": true,
+        "host": false
+      },
+      "how": "git",
+      "link": {
+        "host": "cloudflare",
+        "account": {
+          "id": "4978d9ebcc46d3a09b10903f76210789",
+          "name": "sergiojurado.casado@gmail.com"
+        },
+        "accountId": "d84658746e925afe768db13e48a136a7",
+        "name": "numplate"
+      }
+    }
+  },
+  "addons": {},
+  "framework": {
+    "enabled": false,
+    "config": {
+      "modules": {},
+      "colors": {
+        "primary": {
+          "hex": "#5b8cff",
+          "on": true
+        },
+        "secondary": {
+          "hex": "#22c55e",
+          "on": true
+        },
+        "tertiary": {
+          "hex": "#a855f7",
+          "on": true
+        },
+        "accent": {
+          "hex": "#ff6a3d",
+          "on": true
+        },
+        "base": {
+          "hex": "#0e1220",
+          "on": true
+        },
+        "neutral": {
+          "hex": "#0b0b0d",
+          "on": true
+        },
+        "success": {
+          "hex": "#22c55e",
+          "on": true
+        },
+        "warning": {
+          "hex": "#f59e0b",
+          "on": true
+        },
+        "info": {
+          "hex": "#3b82f6",
+          "on": true
+        },
+        "danger": {
+          "hex": "#ef4444",
+          "on": true
+        },
+        "white": {
+          "hex": "#ffffff",
+          "on": true
+        },
+        "black": {
+          "hex": "#000000",
+          "on": true
+        }
+      },
+      "unifiedLightness": null,
+      "transparencyVars": true,
+      "shadeVars": true,
+      "shadeStops": {
+        "ultraLight": 95,
+        "light": 85,
+        "medium": 50,
+        "dark": 25,
+        "ultraDark": 10,
+        "hover": -8
+      },
+      "minVw": 375,
+      "maxVw": 1440,
+      "rootFontSize": 100,
+      "typeMinSize": 16,
+      "typeMinRatio": 1.2,
+      "typeMaxSize": 18,
+      "typeMaxRatio": 1.25,
+      "headingMinSize": 18,
+      "headingMinRatio": 1.25,
+      "headingMaxSize": 20,
+      "headingMaxRatio": 1.333,
+      "sizeOverrides": {},
+      "colorOverrides": {},
+      "headingFont": "system-ui, sans-serif",
+      "textFont": "system-ui, sans-serif",
+      "textSize": "var(--text-m)",
+      "textColor": "var(--base-400)",
+      "textWeight": 400,
+      "textLineHeight": "1.6",
+      "headingWeight": 700,
+      "headingLineHeight": "1.1",
+      "headingColor": "var(--base-400)",
+      "spaceMinSize": 16,
+      "spaceMinRatio": 1.5,
+      "spaceMaxSize": 24,
+      "spaceMaxRatio": 1.5,
+      "sectionMinSize": 48,
+      "sectionMinRatio": 1.5,
+      "sectionMaxSize": 80,
+      "sectionMaxRatio": 1.5,
+      "contentWidth": "80rem",
+      "containerSpacing": "var(--space-l)",
+      "contentSpacing": "var(--space-m)",
+      "layoutFluid": false,
+      "contentWidthMin": 640,
+      "contentWidthMax": 1280,
+      "borderWidth": "1px",
+      "borderLight": "var(--neutral-200)",
+      "borderDark": "var(--neutral-400)",
+      "elementStyles": {},
+      "buttons": {
+        "baseClass": "btn",
+        "tokens": {},
+        "variants": [
+          {
+            "id": "primary",
+            "label": "Primary",
+            "kind": "color",
+            "color": "primary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "secondary",
+            "label": "Secondary",
+            "kind": "color",
+            "color": "secondary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "tertiary",
+            "label": "Tertiary",
+            "kind": "color",
+            "color": "tertiary",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "accent",
+            "label": "Accent",
+            "kind": "color",
+            "color": "accent",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "base",
+            "label": "Base",
+            "kind": "color",
+            "color": "base",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "neutral",
+            "label": "Neutral",
+            "kind": "color",
+            "color": "neutral",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "success",
+            "label": "Success",
+            "kind": "color",
+            "color": "success",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "warning",
+            "label": "Warning",
+            "kind": "color",
+            "color": "warning",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "info",
+            "label": "Info",
+            "kind": "color",
+            "color": "info",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "danger",
+            "label": "Danger",
+            "kind": "color",
+            "color": "danger",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "white",
+            "label": "White",
+            "kind": "color",
+            "color": "white",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "black",
+            "label": "Black",
+            "kind": "color",
+            "color": "black",
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "theme",
+            "label": "Theme",
+            "kind": "color",
+            "color": "primary",
+            "themed": true,
+            "on": true,
+            "builtin": true
+          },
+          {
+            "id": "outline",
+            "label": "Outline",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "transparent",
+              "text-color": "var(--btn-tone)",
+              "border-color": "var(--btn-tone)",
+              "background-hover": "var(--btn-tone)",
+              "text-color-hover": "var(--btn-tone-contrast)",
+              "border-color-hover": "var(--btn-tone)",
+              "shadow": "none"
+            }
+          },
+          {
+            "id": "soft",
+            "label": "Soft",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "var(--btn-tone-soft)",
+              "text-color": "var(--btn-tone)",
+              "border-color": "transparent",
+              "background-hover": "var(--btn-tone)",
+              "text-color-hover": "var(--btn-tone-contrast)",
+              "shadow": "none"
+            }
+          },
+          {
+            "id": "text",
+            "label": "Text",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "background": "transparent",
+              "text-color": "var(--btn-tone)",
+              "border-color": "transparent",
+              "background-hover": "var(--btn-tone-soft)",
+              "text-color-hover": "var(--btn-tone-hover)",
+              "border-color-hover": "transparent",
+              "shadow": "none",
+              "padding-inline": "0.4em"
+            }
+          },
+          {
+            "id": "pill",
+            "label": "Pill",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "border-radius": "999px"
+            }
+          },
+          {
+            "id": "block",
+            "label": "Full width",
+            "kind": "style",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "width": "100%"
+            }
+          },
+          {
+            "id": "xs",
+            "label": "Extra small",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-xs)",
+              "padding-block": "0.5em",
+              "padding-inline": "0.9em"
+            }
+          },
+          {
+            "id": "s",
+            "label": "Small",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-s)",
+              "padding-block": "0.65em",
+              "padding-inline": "1.1em"
+            }
+          },
+          {
+            "id": "l",
+            "label": "Large",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-l)",
+              "padding-block": "0.9em",
+              "padding-inline": "1.6em"
+            }
+          },
+          {
+            "id": "xl",
+            "label": "Extra large",
+            "kind": "size",
+            "on": true,
+            "builtin": true,
+            "tokens": {
+              "font-size": "var(--text-xl)",
+              "padding-block": "1em",
+              "padding-inline": "2em"
+            }
+          }
+        ]
+      },
+      "bodyBg": "var(--white)",
+      "radius": "8px",
+      "imageRadius": "0px",
+      "shadowStrength": 0.18,
+      "motionDuration": 700,
+      "motionEase": "smooth",
+      "motionDistance": "32px",
+      "motionStagger": 90,
+      "motionPerspective": "900px",
+      "textures": [],
+      "themes": [
+        {
+          "id": "thm-mxen65cq-e31q",
+          "slug": "dark",
+          "name": "Dark",
+          "preset": "dark",
+          "on": true,
+          "scheme": "dark",
+          "vars": {
+            "bg": "var(--base-500, #101014)",
+            "fg": "var(--white, #ffffff)"
+          }
+        },
+        {
+          "id": "thm-mxen68nz-qurh",
+          "slug": "soft",
+          "name": "Soft",
+          "preset": "soft",
+          "on": true,
+          "scheme": "normal",
+          "vars": {
+            "bg": "var(--base-100, #f4f5f7)",
+            "fg": "var(--base-500, #101014)"
+          }
+        },
+        {
+          "id": "thm-mxen6d2l-jb8s",
+          "slug": "brand",
+          "name": "Brand",
+          "preset": "brand",
+          "on": true,
+          "scheme": "normal",
+          "vars": {
+            "bg": "var(--primary)",
+            "fg": "#ffffff"
+          }
+        }
+      ]
+    }
+  },
+  "variables": [],
+  "styles": [],
+  "fonts": [],
+  "icons": [],
+  "components": [],
+  "templates": [],
+  "popups": [],
+  "forms": {
+    "enabled": true,
+    "forms": []
+  },
+  "snippets": [],
+  "collections": {
+    "collections": [],
+    "taxonomies": []
+  },
+  "sources": [],
+  "media": {
+    "collections": [],
+    "assets": {}
+  },
+  "pages": {},
+  "ownPages": {
+    "index": {
+      "route": "index",
+      "title": "Index",
+      "root": [
+        {
+          "id": "r-code-5",
+          "tag": "astro-code",
+          "attrs": {
+            "builder-data-element": "code",
+            "data-open": "<Layout>",
+            "data-close": "</Layout>"
+          },
+          "children": [
+            {
+              "id": "r-main-1",
+              "tag": "main",
+              "classes": [
+                "w-full",
+                "max-w-md",
+                "mx-auto",
+                "my-8"
+              ],
+              "children": [
+                {
+                  "id": "r-code-2",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<Header />"
+                },
+                {
+                  "id": "r-code-3",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<AppIsland client:load />"
+                },
+                {
+                  "id": "r-code-4",
+                  "tag": "astro-code",
+                  "attrs": {
+                    "builder-data-element": "code"
+                  },
+                  "children": [],
+                  "html": "<Footer />"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "stylesheets": [
+        {
+          "id": "global",
+          "name": "Global",
+          "rules": []
+        }
+      ],
+      "frontmatter": "import AppIsland from '../components/AppIsland.vue';\nimport Footer from '../components/Footer.astro';\nimport Header from '../components/Header.astro';\nimport Layout from '../layouts/Layout.astro';",
+      "file": "own"
+    }
+  },
+  "emitted": {
+    "src/pages/index.astro": "499ab0b7af273d65+",
+    "src/styles/generated/framework.css": "f9f3dd21ccf15599"
+  }
+}

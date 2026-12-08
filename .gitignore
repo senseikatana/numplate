@@ -8,3 +8,6 @@ node_modules
 .prisma/
 dist/
 .wrangler/
+
+# sitereal engine state (one machine, one run)
+.sitereal/
