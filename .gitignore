@@ -8,11 +8,5 @@ node_modules
 .prisma/
 dist/
 .wrangler/
-
-<<<<<<< Updated upstream
 # sitereal engine state (one machine, one run)
 .sitereal/
-=======
-# environment variables — provider keys live here
-.env
->>>>>>> Stashed changes
